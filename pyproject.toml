@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "djengoo_id"
+version = "0.1.0"
+description = "Django OAuth2 authentication backend for Djengoo ID Provider"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Djengoo Team"}
+]
+keywords = ["django", "oauth2", "authentication", "djengoo", "social-auth"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: Django",
+    "Framework :: Django :: 4.2",
+    "Framework :: Django :: 5.0",
+    "Framework :: Django :: 5.1",
+    "Framework :: Django :: 5.2",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "Django>=4.2",
+    "social-auth-core>=4.5",
+    "djangorestframework-simplejwt>=5.5",
+    "requests>=2.32",
+]
+
+[project.urls]
+Homepage = "https://github.com/djengoo/djengoo-id"
+Repository = "https://github.com/djengoo/djengoo-id"
+Issues = "https://github.com/djengoo/djengoo-id/issues"
+
+[tool.setuptools]
+packages = ["djengoo_id"]
+
+[tool.setuptools.package-data]
+djengoo_id = ["*.py"]
